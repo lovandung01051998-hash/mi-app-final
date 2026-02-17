@@ -1,0 +1,41 @@
+{
+  "name": "la-pocha-backend",
+  "version": "1.0.0",
+  "description": "Game server for La Pocha",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "node dist/index.js",
+    "dev": "nodemon",
+    "build": "tsc",
+    "lint": "eslint src/**/*.ts",
+    "test": "vitest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.1",
+    "express": "^4.18.2",
+    "express-mongo-sanitize": "^2.2.0",
+    "pg": "^8.11.3",
+    "redis": "^4.6.12",
+    "socket.io": "^4.7.4",
+    "socket.io-client": "^4.8.3",
+    "validator": "^13.15.26",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.11.16",
+    "@types/pg": "^8.11.0",
+    "@types/socket.io": "^3.0.2",
+    "@types/validator": "^13.15.10",
+    "eslint": "^8.56.0",
+    "nodemon": "^3.0.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3",
+    "vitest": "^1.6.1"
+  }
+}
